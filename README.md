@@ -4,6 +4,16 @@
 ## Simen "The deagle "Gudbransen
 
 
+### Task
+Characteristic Root Analysis and Regularization for Linear Time Series Forecasting (book chapters 4, 13) Idea. A linear forecaster behaves like a linear difference equation, and the characteristic roots of
+what it learns govern its long-term forecasts. With noisy data, models learn spurious roots, and
+suppressing them needs disproportionately more training data. The authors propose rank reduc-
+tion (Reduced-Rank Regression and Direct Weight Rank Reduction) and an adaptive regulariser,
+Root Purge, that learns a noise-suppressing null space. Paper · Code
+Datasets. Two standard long-horizon forecasting benchmarks from the paper’s experiments, for
+example Dataset 1: ETTh1 and Dataset 2: Weather (the preprocessed file is linked from the Auto-
+former repository). Confirm in the paper which benchmarks it reports before week 2.
+
 ### [The paper](https://arxiv.org/abs/2509.23597)
 
 
