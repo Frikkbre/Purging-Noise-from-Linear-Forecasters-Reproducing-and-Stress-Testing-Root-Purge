@@ -1,36 +1,37 @@
 #!/usr/bin/env bash
-# Creates the conda environment for reproducing RootPurge (CPU-only, works on macOS).
-# Usage: ./setup.sh            (env name defaults to "rootpurge")
-#        ENV_NAME=foo ./setup.sh
+# Creates the Python environment for reproducing RootPurge, using uv (CPU-only; works on macOS and Linux).
+# The venv lives outside the project folder by default, because OneDrive syncing a venv is slow and can break it.
+# Usage: ./setup.sh
+#        VENV_DIR=/some/other/path ./setup.sh
 set -euo pipefail
 
-ENV_NAME="${ENV_NAME:-rootpurge}"
-PYTHON_VERSION="3.10"
+VENV_DIR="${VENV_DIR:-$HOME/.virtualenvs/Introduction-to-Machine-Learning-Portfolio}"
+PYTHON_VERSION="3.10"   # the repo pins pandas==1.5.3, which has no wheels for Python 3.12+
 
-if ! command -v conda >/dev/null 2>&1; then
-  echo "conda not found. Install Miniforge first, then open a new terminal and re-run:"
-  echo "  brew install --cask miniforge && conda init \"\$(basename \"\$SHELL\")\""
+if ! command -v uv >/dev/null 2>&1; then
+  echo "uv not found. Install it with:  brew install uv   (or: curl -LsSf https://astral.sh/uv/install.sh | sh)"
   exit 1
 fi
 
-if conda env list | awk '{print $1}' | grep -qx "$ENV_NAME"; then
-  echo "Environment '$ENV_NAME' already exists, reusing it."
+if [ -x "$VENV_DIR/bin/python" ]; then
+  echo "Reusing existing venv at $VENV_DIR"
 else
-  echo "Creating environment '$ENV_NAME' (Python $PYTHON_VERSION)..."
-  conda create -n "$ENV_NAME" "python=$PYTHON_VERSION" -y
+  echo "Creating venv at $VENV_DIR (Python $PYTHON_VERSION)..."
+  uv venv --python "$PYTHON_VERSION" "$VENV_DIR"
+fi
+
+PY="$VENV_DIR/bin/python"
+
+# On Linux plain `pip install torch` pulls ~2 GB of CUDA libraries; use the CPU-only wheel instead.
+if [ "$(uname -s)" = "Linux" ]; then
+  uv pip install --python "$PY" torch==2.2.2 --index-url https://download.pytorch.org/whl/cpu
+else
+  uv pip install --python "$PY" torch==2.2.2
 fi
 
 # Versions pinned to the official RootPurge repo (README + requirements.txt).
-# The README's pytorch-cuda line is left out: no CUDA on macOS, and the linear models run fine on CPU.
 # seaborn is imported by Rank_Reduction/run_RRR.py but missing from their requirements.txt.
-conda run -n "$ENV_NAME" python -m pip install --upgrade pip
-# On Linux (e.g. the Docker image) plain `pip install torch` pulls ~2 GB of CUDA libraries; use the CPU-only wheel instead.
-if [ "$(uname -s)" = "Linux" ]; then
-  conda run -n "$ENV_NAME" python -m pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cpu
-else
-  conda run -n "$ENV_NAME" python -m pip install torch==2.2.2
-fi
-conda run -n "$ENV_NAME" python -m pip install \
+uv pip install --python "$PY" \
   numpy==1.26.0 \
   pandas==1.5.3 \
   scikit-learn==1.2.2 \
@@ -43,10 +44,8 @@ conda run -n "$ENV_NAME" python -m pip install \
   jupyter \
   ipykernel
 
-# Register the env as a Jupyter kernel so the notebooks in src/ can select it.
-conda run -n "$ENV_NAME" python -m ipykernel install --user --name "$ENV_NAME" --display-name "Python ($ENV_NAME)"
-
-conda run -n "$ENV_NAME" python -c "import torch, numpy, pandas, sklearn; print('torch', torch.__version__, '| numpy', numpy.__version__, '| OK')"
+"$PY" -c "import torch, numpy, pandas, sklearn, seaborn; print('torch', torch.__version__, '| numpy', numpy.__version__, '| OK')"
 
 echo
-echo "Done. Activate with:  conda activate $ENV_NAME"
+echo "Done. Interpreter for PyCharm:  $PY"
+echo "Activate in a shell with:       source $VENV_DIR/bin/activate"
