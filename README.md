@@ -16,6 +16,8 @@ former repository). Confirm in the paper which benchmarks it reports before week
 
 ### [The paper](https://arxiv.org/abs/2509.23597)
 
-
-
 ### [The code](https://github.com/Wangzzzzzzzz/RootPurge.git)
+
+### [Dataset 1](https://github.com/zhouhaoyi/ETDataset.git)
+
+#### [Dataset 2](https://github.com/thuml/Autoformer.git)
