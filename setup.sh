@@ -5,6 +5,8 @@
 #        VENV_DIR=/some/other/path ./setup.sh
 set -euo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
 VENV_DIR="${VENV_DIR:-$HOME/.virtualenvs/Introduction-to-Machine-Learning-Portfolio}"
 PYTHON_VERSION="3.10"   # the repo pins pandas==1.5.3, which has no wheels for Python 3.12+
 
@@ -29,20 +31,7 @@ else
   uv pip install --python "$PY" torch==2.2.2
 fi
 
-# Versions pinned to the official RootPurge repo (README + requirements.txt).
-# seaborn is imported by Rank_Reduction/run_RRR.py but missing from their requirements.txt.
-uv pip install --python "$PY" \
-  numpy==1.26.0 \
-  pandas==1.5.3 \
-  scikit-learn==1.2.2 \
-  scipy==1.10.1 \
-  matplotlib==3.9.2 \
-  einops==0.8.0 \
-  sympy==1.11.1 \
-  tqdm==4.64.1 \
-  seaborn \
-  jupyter \
-  ipykernel
+uv pip install --python "$PY" -r "$SCRIPT_DIR/requirements.txt"
 
 "$PY" -c "import torch, numpy, pandas, sklearn, seaborn; print('torch', torch.__version__, '| numpy', numpy.__version__, '| OK')"
 
