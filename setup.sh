@@ -31,8 +31,11 @@ fi
 
 # Versions pinned to the official RootPurge repo (README + requirements.txt).
 # seaborn is imported by Rank_Reduction/run_RRR.py but missing from their requirements.txt.
+# patool and sktime are imported by RootPurge's data_provider (needed by linear_model/run_forecasting.py).
 uv pip install --python "$PY" \
   numpy==1.26.0 \
+  patool==1.12 \
+  sktime==1.2.0 \
   pandas==1.5.3 \
   scikit-learn==1.2.2 \
   scipy==1.10.1 \
@@ -44,7 +47,7 @@ uv pip install --python "$PY" \
   jupyter \
   ipykernel
 
-"$PY" -c "import torch, numpy, pandas, sklearn, seaborn; print('torch', torch.__version__, '| numpy', numpy.__version__, '| OK')"
+"$PY" -c "import torch, numpy, pandas, sklearn, seaborn, patoolib, sktime; print('torch', torch.__version__, '| numpy', numpy.__version__, '| OK')"
 
 echo
 echo "Done. Interpreter for PyCharm:  $PY"
