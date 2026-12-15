@@ -1,0 +1,18 @@
+data: ETTh1, input: 720, output: 96
+train 7825
+val 2785
+test 2785
+optimal val idx: 1, optimal test idx: 1
+test loss on min val: 0.367
+test loss on min 3 val: 0.367
+test loss on min 5 val: 0.367
+min test loss 0.367
+data: ETTh1, input: 720, output: 336
+train 7585
+val 2545
+test 2545
+optimal val idx: 0, optimal test idx: 1
+test loss on min val: 0.441
+test loss on min 3 val: 0.430
+test loss on min 5 val: 0.430
+min test loss 0.430

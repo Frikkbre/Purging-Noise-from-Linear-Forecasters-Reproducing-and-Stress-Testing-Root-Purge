@@ -1,0 +1,207 @@
+train 36072
+test 10444
+val 5175
+SpecLinear_data_weather_d0.00_IN_dm64_df2048_L720_F96_regC0.0000
+using cuda as training device!
+================start_train================
+Step: 50, lr: 5.00000e-04 | Train loss:0.6756 mse:0.6756 checker:0.0185 | Vali loss: 0.515/0.403 | Test loss: 0.204/0.270
+Validation loss decreased (inf --> 0.515058).  Saving model ...
+Step: 100, lr: 5.00000e-04 | Train loss:0.5888 mse:0.5888 checker:0.0132 | Vali loss: 0.452/0.354 | Test loss: 0.180/0.246
+Validation loss decreased (0.515058 --> 0.451532).  Saving model ...
+Step: 150, lr: 5.00000e-04 | Train loss:0.5371 mse:0.5371 checker:0.0110 | Vali loss: 0.425/0.328 | Test loss: 0.171/0.234
+Validation loss decreased (0.451532 --> 0.425442).  Saving model ...
+Step: 200, lr: 5.00000e-04 | Train loss:0.5056 mse:0.5056 checker:0.0098 | Vali loss: 0.415/0.315 | Test loss: 0.166/0.227
+Validation loss decreased (0.425442 --> 0.414919).  Saving model ...
+Step: 250, lr: 5.00000e-04 | Train loss:0.4950 mse:0.4950 checker:0.0091 | Vali loss: 0.411/0.308 | Test loss: 0.162/0.223
+Validation loss decreased (0.414919 --> 0.411099).  Saving model ...
+Step: 300, lr: 5.00000e-04 | Train loss:0.4253 mse:0.4253 checker:0.0062 | Vali loss: 0.409/0.303 | Test loss: 0.159/0.219
+Validation loss decreased (0.411099 --> 0.408655).  Saving model ...
+Step: 350, lr: 5.00000e-04 | Train loss:0.4193 mse:0.4193 checker:0.0063 | Vali loss: 0.409/0.301 | Test loss: 0.158/0.217
+EarlyStopping counter: 1 out of 5000
+Step: 400, lr: 5.00000e-04 | Train loss:0.4192 mse:0.4192 checker:0.0064 | Vali loss: 0.400/0.297 | Test loss: 0.156/0.215
+Validation loss decreased (0.408655 --> 0.399602).  Saving model ...
+Step: 450, lr: 5.00000e-04 | Train loss:0.4116 mse:0.4116 checker:0.0064 | Vali loss: 0.398/0.294 | Test loss: 0.154/0.213
+Validation loss decreased (0.399602 --> 0.397608).  Saving model ...
+Step: 500, lr: 5.00000e-04 | Train loss:0.4131 mse:0.4131 checker:0.0065 | Vali loss: 0.396/0.293 | Test loss: 0.153/0.211
+Validation loss decreased (0.397608 --> 0.396147).  Saving model ...
+Step: 550, lr: 5.00000e-04 | Train loss:0.4072 mse:0.4072 checker:0.0065 | Vali loss: 0.395/0.291 | Test loss: 0.152/0.210
+Validation loss decreased (0.396147 --> 0.395421).  Saving model ...
+Step: 600, lr: 5.00000e-04 | Train loss:0.3530 mse:0.3530 checker:0.0064 | Vali loss: 0.394/0.289 | Test loss: 0.151/0.209
+Validation loss decreased (0.395421 --> 0.394074).  Saving model ...
+Step: 650, lr: 5.00000e-04 | Train loss:0.3998 mse:0.3998 checker:0.0065 | Vali loss: 0.392/0.288 | Test loss: 0.151/0.208
+Validation loss decreased (0.394074 --> 0.391954).  Saving model ...
+Step: 700, lr: 5.00000e-04 | Train loss:0.3873 mse:0.3873 checker:0.0064 | Vali loss: 0.390/0.286 | Test loss: 0.150/0.207
+Validation loss decreased (0.391954 --> 0.390377).  Saving model ...
+Step: 750, lr: 5.00000e-04 | Train loss:0.3871 mse:0.3871 checker:0.0065 | Vali loss: 0.395/0.286 | Test loss: 0.149/0.206
+EarlyStopping counter: 1 out of 5000
+Step: 800, lr: 5.00000e-04 | Train loss:0.3991 mse:0.3991 checker:0.0066 | Vali loss: 0.395/0.286 | Test loss: 0.150/0.206
+EarlyStopping counter: 2 out of 5000
+Step: 850, lr: 5.00000e-04 | Train loss:0.4442 mse:0.4442 checker:0.0072 | Vali loss: 0.390/0.284 | Test loss: 0.149/0.205
+Validation loss decreased (0.390377 --> 0.389756).  Saving model ...
+Step: 900, lr: 5.00000e-04 | Train loss:0.3909 mse:0.3909 checker:0.0066 | Vali loss: 0.389/0.284 | Test loss: 0.149/0.205
+Validation loss decreased (0.389756 --> 0.388705).  Saving model ...
+Step: 950, lr: 5.00000e-04 | Train loss:0.3878 mse:0.3878 checker:0.0066 | Vali loss: 0.388/0.283 | Test loss: 0.148/0.204
+Validation loss decreased (0.388705 --> 0.387542).  Saving model ...
+Step: 1000, lr: 5.00000e-04 | Train loss:0.4011 mse:0.4011 checker:0.0067 | Vali loss: 0.390/0.282 | Test loss: 0.148/0.203
+EarlyStopping counter: 1 out of 5000
+Step: 1050, lr: 5.00000e-04 | Train loss:0.4020 mse:0.4020 checker:0.0067 | Vali loss: 0.386/0.282 | Test loss: 0.148/0.203
+Validation loss decreased (0.387542 --> 0.386350).  Saving model ...
+Step: 1100, lr: 5.00000e-04 | Train loss:0.3989 mse:0.3989 checker:0.0067 | Vali loss: 0.388/0.281 | Test loss: 0.147/0.202
+EarlyStopping counter: 1 out of 5000
+Step: 1150, lr: 4.50000e-04 | Train loss:0.3950 mse:0.3950 checker:0.0066 | Vali loss: 0.390/0.281 | Test loss: 0.147/0.202
+EarlyStopping counter: 2 out of 5000
+Step: 1200, lr: 4.50000e-04 | Train loss:0.3991 mse:0.3991 checker:0.0068 | Vali loss: 0.388/0.281 | Test loss: 0.147/0.201
+EarlyStopping counter: 3 out of 5000
+Step: 1250, lr: 4.50000e-04 | Train loss:0.3832 mse:0.3832 checker:0.0067 | Vali loss: 0.384/0.280 | Test loss: 0.147/0.202
+Validation loss decreased (0.386350 --> 0.384222).  Saving model ...
+Step: 1300, lr: 4.50000e-04 | Train loss:0.3986 mse:0.3986 checker:0.0068 | Vali loss: 0.385/0.279 | Test loss: 0.146/0.201
+EarlyStopping counter: 1 out of 5000
+Step: 1350, lr: 4.50000e-04 | Train loss:0.3954 mse:0.3954 checker:0.0068 | Vali loss: 0.384/0.279 | Test loss: 0.146/0.201
+Validation loss decreased (0.384222 --> 0.384082).  Saving model ...
+Step: 1400, lr: 4.50000e-04 | Train loss:0.3929 mse:0.3929 checker:0.0069 | Vali loss: 0.387/0.279 | Test loss: 0.147/0.201
+EarlyStopping counter: 1 out of 5000
+Step: 1450, lr: 4.05000e-04 | Train loss:0.3774 mse:0.3774 checker:0.0069 | Vali loss: 0.385/0.279 | Test loss: 0.146/0.200
+EarlyStopping counter: 2 out of 5000
+Step: 1500, lr: 4.05000e-04 | Train loss:0.3963 mse:0.3963 checker:0.0071 | Vali loss: 0.388/0.279 | Test loss: 0.146/0.201
+EarlyStopping counter: 3 out of 5000
+Step: 1550, lr: 4.05000e-04 | Train loss:0.3946 mse:0.3946 checker:0.0071 | Vali loss: 0.384/0.278 | Test loss: 0.146/0.200
+Validation loss decreased (0.384082 --> 0.383505).  Saving model ...
+Step: 1600, lr: 4.05000e-04 | Train loss:0.3944 mse:0.3944 checker:0.0071 | Vali loss: 0.383/0.278 | Test loss: 0.146/0.199
+Validation loss decreased (0.383505 --> 0.382515).  Saving model ...
+Step: 1650, lr: 4.05000e-04 | Train loss:0.3909 mse:0.3909 checker:0.0070 | Vali loss: 0.383/0.277 | Test loss: 0.145/0.199
+EarlyStopping counter: 1 out of 5000
+Step: 1700, lr: 3.64500e-04 | Train loss:0.3910 mse:0.3910 checker:0.0062 | Vali loss: 0.381/0.277 | Test loss: 0.145/0.199
+Validation loss decreased (0.382515 --> 0.381288).  Saving model ...
+Step: 1750, lr: 3.64500e-04 | Train loss:0.3966 mse:0.3966 checker:0.0070 | Vali loss: 0.387/0.277 | Test loss: 0.146/0.199
+EarlyStopping counter: 1 out of 5000
+Step: 1800, lr: 3.64500e-04 | Train loss:0.3955 mse:0.3955 checker:0.0070 | Vali loss: 0.384/0.277 | Test loss: 0.145/0.199
+EarlyStopping counter: 2 out of 5000
+Step: 1850, lr: 3.64500e-04 | Train loss:0.3953 mse:0.3953 checker:0.0070 | Vali loss: 0.382/0.277 | Test loss: 0.145/0.199
+EarlyStopping counter: 3 out of 5000
+Step: 1900, lr: 3.64500e-04 | Train loss:0.3883 mse:0.3883 checker:0.0069 | Vali loss: 0.384/0.277 | Test loss: 0.145/0.199
+EarlyStopping counter: 4 out of 5000
+Step: 1950, lr: 3.64500e-04 | Train loss:0.3956 mse:0.3956 checker:0.0069 | Vali loss: 0.380/0.276 | Test loss: 0.145/0.198
+Validation loss decreased (0.381288 --> 0.380243).  Saving model ...
+Step: 2000, lr: 3.28050e-04 | Train loss:0.4280 mse:0.4280 checker:0.0067 | Vali loss: 0.379/0.275 | Test loss: 0.145/0.198
+Validation loss decreased (0.380243 --> 0.379198).  Saving model ...
+Step: 2050, lr: 3.28050e-04 | Train loss:0.4020 mse:0.4020 checker:0.0068 | Vali loss: 0.381/0.276 | Test loss: 0.145/0.198
+EarlyStopping counter: 1 out of 5000
+Step: 2100, lr: 3.28050e-04 | Train loss:0.3890 mse:0.3890 checker:0.0067 | Vali loss: 0.381/0.276 | Test loss: 0.145/0.198
+EarlyStopping counter: 2 out of 5000
+Step: 2150, lr: 3.28050e-04 | Train loss:0.3852 mse:0.3852 checker:0.0067 | Vali loss: 0.381/0.276 | Test loss: 0.145/0.198
+EarlyStopping counter: 3 out of 5000
+Step: 2200, lr: 3.28050e-04 | Train loss:0.3853 mse:0.3853 checker:0.0067 | Vali loss: 0.385/0.276 | Test loss: 0.145/0.198
+EarlyStopping counter: 4 out of 5000
+Step: 2250, lr: 3.28050e-04 | Train loss:0.3908 mse:0.3908 checker:0.0066 | Vali loss: 0.378/0.275 | Test loss: 0.144/0.198
+Validation loss decreased (0.379198 --> 0.378410).  Saving model ...
+Step: 2300, lr: 2.95245e-04 | Train loss:0.3965 mse:0.3965 checker:0.0068 | Vali loss: 0.380/0.275 | Test loss: 0.144/0.198
+EarlyStopping counter: 1 out of 5000
+Step: 2350, lr: 2.95245e-04 | Train loss:0.3829 mse:0.3829 checker:0.0067 | Vali loss: 0.382/0.275 | Test loss: 0.145/0.198
+EarlyStopping counter: 2 out of 5000
+Step: 2400, lr: 2.95245e-04 | Train loss:0.3839 mse:0.3839 checker:0.0067 | Vali loss: 0.380/0.275 | Test loss: 0.145/0.198
+EarlyStopping counter: 3 out of 5000
+Step: 2450, lr: 2.95245e-04 | Train loss:0.3862 mse:0.3862 checker:0.0066 | Vali loss: 0.378/0.275 | Test loss: 0.144/0.197
+Validation loss decreased (0.378410 --> 0.378326).  Saving model ...
+Step: 2500, lr: 2.95245e-04 | Train loss:0.3868 mse:0.3868 checker:0.0066 | Vali loss: 0.381/0.275 | Test loss: 0.144/0.197
+EarlyStopping counter: 1 out of 5000
+Step: 2550, lr: 2.65721e-04 | Train loss:0.4029 mse:0.4029 checker:0.0067 | Vali loss: 0.380/0.275 | Test loss: 0.144/0.197
+EarlyStopping counter: 2 out of 5000
+Step: 2600, lr: 2.65721e-04 | Train loss:0.3943 mse:0.3943 checker:0.0065 | Vali loss: 0.379/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 3 out of 5000
+Step: 2650, lr: 2.65721e-04 | Train loss:0.3848 mse:0.3848 checker:0.0064 | Vali loss: 0.379/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 4 out of 5000
+Step: 2700, lr: 2.65721e-04 | Train loss:0.3900 mse:0.3900 checker:0.0066 | Vali loss: 0.380/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 5 out of 5000
+Step: 2750, lr: 2.65721e-04 | Train loss:0.3886 mse:0.3886 checker:0.0066 | Vali loss: 0.381/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 6 out of 5000
+Step: 2800, lr: 2.65721e-04 | Train loss:0.3851 mse:0.3851 checker:0.0066 | Vali loss: 0.379/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 7 out of 5000
+Step: 2850, lr: 2.39148e-04 | Train loss:0.3465 mse:0.3465 checker:0.0064 | Vali loss: 0.381/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 8 out of 5000
+Step: 2900, lr: 2.39148e-04 | Train loss:0.3765 mse:0.3765 checker:0.0064 | Vali loss: 0.379/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 9 out of 5000
+Step: 2950, lr: 2.39148e-04 | Train loss:0.3787 mse:0.3787 checker:0.0065 | Vali loss: 0.383/0.274 | Test loss: 0.144/0.196
+EarlyStopping counter: 10 out of 5000
+Step: 3000, lr: 2.39148e-04 | Train loss:0.3813 mse:0.3813 checker:0.0064 | Vali loss: 0.384/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 11 out of 5000
+Step: 3050, lr: 2.39148e-04 | Train loss:0.3845 mse:0.3845 checker:0.0064 | Vali loss: 0.379/0.273 | Test loss: 0.144/0.196
+EarlyStopping counter: 12 out of 5000
+Step: 3100, lr: 2.39148e-04 | Train loss:0.3864 mse:0.3864 checker:0.0064 | Vali loss: 0.379/0.274 | Test loss: 0.144/0.196
+EarlyStopping counter: 13 out of 5000
+Step: 3150, lr: 2.15234e-04 | Train loss:0.3991 mse:0.3991 checker:0.0066 | Vali loss: 0.379/0.273 | Test loss: 0.144/0.196
+EarlyStopping counter: 14 out of 5000
+Step: 3200, lr: 2.15234e-04 | Train loss:0.3982 mse:0.3982 checker:0.0066 | Vali loss: 0.377/0.273 | Test loss: 0.144/0.197
+Validation loss decreased (0.378326 --> 0.376592).  Saving model ...
+Step: 3250, lr: 2.15234e-04 | Train loss:0.3967 mse:0.3967 checker:0.0065 | Vali loss: 0.382/0.274 | Test loss: 0.144/0.196
+EarlyStopping counter: 1 out of 5000
+Step: 3300, lr: 2.15234e-04 | Train loss:0.3922 mse:0.3922 checker:0.0065 | Vali loss: 0.379/0.274 | Test loss: 0.144/0.197
+EarlyStopping counter: 2 out of 5000
+Step: 3350, lr: 2.15234e-04 | Train loss:0.3858 mse:0.3858 checker:0.0065 | Vali loss: 0.382/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 3 out of 5000
+Step: 3400, lr: 1.93710e-04 | Train loss:0.3510 mse:0.3510 checker:0.0066 | Vali loss: 0.380/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 4 out of 5000
+Step: 3450, lr: 1.93710e-04 | Train loss:0.3576 mse:0.3576 checker:0.0065 | Vali loss: 0.378/0.273 | Test loss: 0.144/0.196
+EarlyStopping counter: 5 out of 5000
+Step: 3500, lr: 1.93710e-04 | Train loss:0.3783 mse:0.3783 checker:0.0065 | Vali loss: 0.379/0.273 | Test loss: 0.144/0.196
+EarlyStopping counter: 6 out of 5000
+Step: 3550, lr: 1.93710e-04 | Train loss:0.3837 mse:0.3837 checker:0.0064 | Vali loss: 0.378/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 7 out of 5000
+Step: 3600, lr: 1.93710e-04 | Train loss:0.3817 mse:0.3817 checker:0.0064 | Vali loss: 0.378/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 8 out of 5000
+Step: 3650, lr: 1.93710e-04 | Train loss:0.3881 mse:0.3881 checker:0.0065 | Vali loss: 0.377/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 9 out of 5000
+Step: 3700, lr: 1.74339e-04 | Train loss:0.3875 mse:0.3875 checker:0.0067 | Vali loss: 0.379/0.273 | Test loss: 0.144/0.196
+EarlyStopping counter: 10 out of 5000
+Step: 3750, lr: 1.74339e-04 | Train loss:0.3828 mse:0.3828 checker:0.0065 | Vali loss: 0.377/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 11 out of 5000
+Step: 3800, lr: 1.74339e-04 | Train loss:0.3797 mse:0.3797 checker:0.0065 | Vali loss: 0.377/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 12 out of 5000
+Step: 3850, lr: 1.74339e-04 | Train loss:0.3850 mse:0.3850 checker:0.0065 | Vali loss: 0.379/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 13 out of 5000
+Step: 3900, lr: 1.74339e-04 | Train loss:0.3849 mse:0.3849 checker:0.0066 | Vali loss: 0.378/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 14 out of 5000
+Step: 3950, lr: 1.56905e-04 | Train loss:0.4223 mse:0.4223 checker:0.0062 | Vali loss: 0.378/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 15 out of 5000
+Step: 4000, lr: 1.56905e-04 | Train loss:0.3979 mse:0.3979 checker:0.0065 | Vali loss: 0.379/0.272 | Test loss: 0.143/0.196
+EarlyStopping counter: 16 out of 5000
+Step: 4050, lr: 1.56905e-04 | Train loss:0.3859 mse:0.3859 checker:0.0065 | Vali loss: 0.376/0.272 | Test loss: 0.143/0.196
+Validation loss decreased (0.376592 --> 0.376066).  Saving model ...
+Step: 4100, lr: 1.56905e-04 | Train loss:0.3887 mse:0.3887 checker:0.0065 | Vali loss: 0.376/0.272 | Test loss: 0.143/0.196
+EarlyStopping counter: 1 out of 5000
+Step: 4150, lr: 1.56905e-04 | Train loss:0.3904 mse:0.3904 checker:0.0065 | Vali loss: 0.376/0.272 | Test loss: 0.143/0.196
+Validation loss decreased (0.376066 --> 0.375935).  Saving model ...
+Step: 4200, lr: 1.56905e-04 | Train loss:0.3881 mse:0.3881 checker:0.0065 | Vali loss: 0.378/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 1 out of 5000
+Step: 4250, lr: 1.41215e-04 | Train loss:0.3780 mse:0.3780 checker:0.0063 | Vali loss: 0.377/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 2 out of 5000
+Step: 4300, lr: 1.41215e-04 | Train loss:0.3752 mse:0.3752 checker:0.0064 | Vali loss: 0.376/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 3 out of 5000
+Step: 4350, lr: 1.41215e-04 | Train loss:0.3849 mse:0.3849 checker:0.0064 | Vali loss: 0.377/0.272 | Test loss: 0.143/0.196
+EarlyStopping counter: 4 out of 5000
+Step: 4400, lr: 1.41215e-04 | Train loss:0.3869 mse:0.3869 checker:0.0064 | Vali loss: 0.377/0.273 | Test loss: 0.143/0.196
+EarlyStopping counter: 5 out of 5000
+Step: 4450, lr: 1.41215e-04 | Train loss:0.3861 mse:0.3861 checker:0.0064 | Vali loss: 0.380/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 6 out of 5000
+Step: 4500, lr: 1.41215e-04 | Train loss:0.3858 mse:0.3858 checker:0.0064 | Vali loss: 0.380/0.273 | Test loss: 0.143/0.195
+EarlyStopping counter: 7 out of 5000
+Step: 4550, lr: 1.27093e-04 | Train loss:0.3961 mse:0.3961 checker:0.0064 | Vali loss: 0.376/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 8 out of 5000
+Step: 4600, lr: 1.27093e-04 | Train loss:0.3771 mse:0.3771 checker:0.0063 | Vali loss: 0.377/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 9 out of 5000
+Step: 4650, lr: 1.27093e-04 | Train loss:0.3919 mse:0.3919 checker:0.0064 | Vali loss: 0.378/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 10 out of 5000
+Step: 4700, lr: 1.27093e-04 | Train loss:0.3894 mse:0.3894 checker:0.0064 | Vali loss: 0.378/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 11 out of 5000
+Step: 4750, lr: 1.27093e-04 | Train loss:0.3887 mse:0.3887 checker:0.0064 | Vali loss: 0.377/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 12 out of 5000
+Step: 4800, lr: 1.14384e-04 | Train loss:0.3792 mse:0.3792 checker:0.0066 | Vali loss: 0.380/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 13 out of 5000
+Step: 4850, lr: 1.14384e-04 | Train loss:0.3906 mse:0.3906 checker:0.0064 | Vali loss: 0.378/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 14 out of 5000
+Step: 4900, lr: 1.14384e-04 | Train loss:0.3825 mse:0.3825 checker:0.0064 | Vali loss: 0.380/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 15 out of 5000
+Step: 4950, lr: 1.14384e-04 | Train loss:0.3779 mse:0.3779 checker:0.0064 | Vali loss: 0.378/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 16 out of 5000
+Step: 5000, lr: 1.14384e-04 | Train loss:0.3797 mse:0.3797 checker:0.0064 | Vali loss: 0.377/0.272 | Test loss: 0.143/0.195
+EarlyStopping counter: 17 out of 5000
+================end_train================

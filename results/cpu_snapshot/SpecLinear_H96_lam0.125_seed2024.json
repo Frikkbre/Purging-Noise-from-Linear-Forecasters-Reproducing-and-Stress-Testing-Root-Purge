@@ -1,0 +1,11 @@
+{
+ "model": "SpecLinear",
+ "H": 96,
+ "lam": 0.125,
+ "seed": 2024,
+ "test_mse": 0.36812,
+ "test_mae": 0.39458782206926335,
+ "val_mse": 0.691,
+ "best_step": 2400,
+ "seconds": 428.0188002586365
+}
