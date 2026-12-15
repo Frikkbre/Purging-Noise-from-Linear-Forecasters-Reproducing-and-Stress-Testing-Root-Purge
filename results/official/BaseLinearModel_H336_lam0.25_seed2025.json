@@ -1,0 +1,11 @@
+{
+ "model": "BaseLinearModel",
+ "H": 336,
+ "lam": 0.25,
+ "seed": 2025,
+ "test_mse": 0.43635,
+ "test_mae": 0.4385345420063358,
+ "val_mse": 1.171,
+ "best_step": 500,
+ "seconds": 117.41096043586731
+}
