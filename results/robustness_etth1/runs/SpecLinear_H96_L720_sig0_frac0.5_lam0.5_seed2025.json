@@ -1,0 +1,19 @@
+{
+ "model": "SpecLinear",
+ "H": 96,
+ "L": 720,
+ "sigma": 0.0,
+ "frac": 0.5,
+ "lam": 0.5,
+ "seed": 2025,
+ "test_mse": 0.36161,
+ "test_mae": 0.3923886520616584,
+ "val_mse": 0.722654,
+ "val_mae": 0.581,
+ "best_step": 1700,
+ "train_steps": 5000,
+ "train_windows": 3505,
+ "device": "cuda",
+ "seconds": 87.19395136833191,
+ "source": "robustness run"
+}
