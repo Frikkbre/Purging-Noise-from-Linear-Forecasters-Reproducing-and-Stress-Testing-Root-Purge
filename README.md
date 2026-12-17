@@ -21,3 +21,13 @@ former repository). Confirm in the paper which benchmarks it reports before week
 ### [Dataset 1](https://github.com/zhouhaoyi/ETDataset.git)
 
 #### [Dataset 2](https://github.com/thuml/Autoformer.git)
+
+### How to run
+
+```bash
+./run_all.sh
+```
+
+This installs the Python environment, downloads the two datasets and the paper's code, and runs all the notebooks. The finished notebooks are saved in `executed/`. It needs `git`, `curl` and [uv](https://docs.astral.sh/uv/), on macOS or Linux.
+
+The saved runs in `results/` are reused. On a new computer, task C first trains 64 Weather models that are too large for git, which takes about two hours. To run only some of the tasks: `./run_all.sh E D B A`.
