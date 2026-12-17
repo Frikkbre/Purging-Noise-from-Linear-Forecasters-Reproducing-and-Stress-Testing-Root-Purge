@@ -1,0 +1,33 @@
+dataset,H,condition,model,es_step,es_gain_mse
+ETTh1,96,10 % data,cnn,2380.0,0.0049
+ETTh1,96,10 % data,lin,100.0,0.1494
+ETTh1,96,25 % data,cnn,240.0,0.0717
+ETTh1,96,25 % data,lin,2680.0,0.0011
+ETTh1,96,50 % data,cnn,340.0,0.0372
+ETTh1,96,50 % data,lin,3960.0,0.0006
+ETTh1,96,clean,cnn,820.0,-0.0052
+ETTh1,96,clean,lin,2560.0,0.0
+ETTh1,96,σ = 0.25,cnn,920.0,-0.0045
+ETTh1,96,σ = 0.25,lin,2420.0,0.0009
+ETTh1,96,σ = 0.5,cnn,980.0,-0.0036
+ETTh1,96,σ = 0.5,lin,2180.0,0.001
+ETTh1,96,σ = 1,cnn,980.0,-0.0037
+ETTh1,96,σ = 1,lin,2340.0,0.0011
+ETTh1,336,clean,cnn,420.0,-0.0128
+ETTh1,336,clean,lin,3440.0,0.0015
+weather,96,10 % data,cnn,260.0,0.0595
+weather,96,10 % data,lin,780.0,0.0012
+weather,96,25 % data,cnn,540.0,0.0209
+weather,96,25 % data,lin,3660.0,-0.0
+weather,96,5 % data,cnn,160.0,0.0821
+weather,96,5 % data,lin,440.0,0.0491
+weather,96,clean,cnn,1720.0,-0.0004
+weather,96,clean,lin,3740.0,-0.0001
+weather,96,σ = 0.25,cnn,1460.0,0.0002
+weather,96,σ = 0.25,lin,3020.0,0.0001
+weather,96,σ = 0.5,cnn,1940.0,0.0038
+weather,96,σ = 0.5,lin,3220.0,0.0004
+weather,96,σ = 1,cnn,2280.0,0.0088
+weather,96,σ = 1,lin,3320.0,0.0007
+weather,336,clean,cnn,2440.0,0.003
+weather,336,clean,lin,3560.0,0.0002
