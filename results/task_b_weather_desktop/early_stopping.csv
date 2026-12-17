@@ -1,0 +1,17 @@
+dataset,H,condition,model,es_step,es_gain_mse
+weather,96,10 % data,cnn,260.0,0.0595
+weather,96,10 % data,lin,780.0,0.0012
+weather,96,25 % data,cnn,540.0,0.0209
+weather,96,25 % data,lin,3660.0,-0.0
+weather,96,5 % data,cnn,160.0,0.0821
+weather,96,5 % data,lin,440.0,0.0491
+weather,96,clean,cnn,1720.0,-0.0004
+weather,96,clean,lin,3740.0,-0.0001
+weather,96,σ = 0.25,cnn,1460.0,0.0002
+weather,96,σ = 0.25,lin,3020.0,0.0001
+weather,96,σ = 0.5,cnn,1940.0,0.0038
+weather,96,σ = 0.5,lin,3220.0,0.0004
+weather,96,σ = 1,cnn,2280.0,0.0088
+weather,96,σ = 1,lin,3320.0,0.0007
+weather,336,clean,cnn,2440.0,0.003
+weather,336,clean,lin,3560.0,0.0002
