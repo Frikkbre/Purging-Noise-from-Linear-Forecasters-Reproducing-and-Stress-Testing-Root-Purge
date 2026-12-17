@@ -1,0 +1,17 @@
+{
+ "model": "SpecLinear",
+ "H": 96,
+ "lam": 0.0,
+ "seed": 2022,
+ "test_mse": 0.14298,
+ "test_mae": 0.1951675619169799,
+ "val_mse": 0.375117,
+ "val_mae": 0.272,
+ "best_step": 4500,
+ "train_steps": 5000,
+ "seconds": 408.21799755096436,
+ "L": 720,
+ "sigma": 0.0,
+ "frac": 1.0,
+ "source": "main Weather run"
+}

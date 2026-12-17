@@ -1,0 +1,15 @@
+{
+ "model": "SpecLinear",
+ "H": 96,
+ "lam": 0.5,
+ "seed": 2021,
+ "test_mse": 0.3587,
+ "test_mae": 0.38995594455287397,
+ "val_mse": 0.679,
+ "best_step": 2400,
+ "seconds": 116.53730821609497,
+ "L": 720,
+ "sigma": 0.0,
+ "frac": 1.0,
+ "source": "main ETTh1 run"
+}

@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# Creates the Python environment for reproducing RootPurge, using uv (CPU-only by default, optional CUDA on Linux; works on macOS and Linux).
+# Creates the Python environment for reproducing RootPurge, using uv (CUDA torch on Linux when an NVIDIA GPU is found, else CPU-only; works on macOS and Linux).
 # The venv lives outside the project folder by default, because OneDrive syncing a venv is slow and can break it.
 # Usage: ./setup.sh
 #        VENV_DIR=/some/other/path ./setup.sh
-#        TORCH_CUDA=cu121 ./setup.sh     # Linux + NVIDIA GPU: install the CUDA 12.1 build of torch instead of CPU-only
+#        TORCH_CUDA=cpu ./setup.sh       # force the CPU-only build of torch even if an NVIDIA GPU is present
+#        TORCH_CUDA=cu118 ./setup.sh     # pick the CUDA build explicitly (default on Linux with a working nvidia-smi: cu121)
 set -euo pipefail
 
 VENV_DIR="${VENV_DIR:-$HOME/.virtualenvs/Introduction-to-Machine-Learning-Portfolio}"
@@ -23,19 +24,29 @@ fi
 
 PY="$VENV_DIR/bin/python"
 
-# On Linux plain `pip install torch` pulls ~2 GB of CUDA libraries; use the CPU-only wheel unless TORCH_CUDA is set.
+# On Linux plain `pip install torch` pulls ~2 GB of CUDA libraries, so pick the build explicitly:
+# TORCH_CUDA unset -> cu121 if nvidia-smi finds a GPU, otherwise the CPU-only wheel.
 # torch 2.2.2 has CUDA wheels for cu118 and cu121. --reinstall-package swaps an existing CPU/CUDA build in place.
 TORCH_CUDA="${TORCH_CUDA:-}"
 if [ "$(uname -s)" = "Linux" ]; then
+  if [ -z "$TORCH_CUDA" ]; then
+    if command -v nvidia-smi >/dev/null 2>&1 && nvidia-smi -L >/dev/null 2>&1; then
+      TORCH_CUDA=cu121
+      echo "NVIDIA GPU detected: installing the CUDA ($TORCH_CUDA) build of torch. Use TORCH_CUDA=cpu to force CPU-only."
+    else
+      TORCH_CUDA=cpu
+      echo "No NVIDIA GPU detected: installing the CPU-only build of torch."
+    fi
+  fi
   case "$TORCH_CUDA" in
-    "")          TORCH_INDEX=cpu ;;
+    cpu)         TORCH_INDEX=cpu ;;
     cu118|cu121) TORCH_INDEX="$TORCH_CUDA" ;;
-    *) echo "TORCH_CUDA must be cu118 or cu121 (torch 2.2.2 wheels), got: $TORCH_CUDA"; exit 1 ;;
+    *) echo "TORCH_CUDA must be cpu, cu118 or cu121 (torch 2.2.2 wheels), got: $TORCH_CUDA"; exit 1 ;;
   esac
   uv pip install --python "$PY" torch==2.2.2 --index-url "https://download.pytorch.org/whl/$TORCH_INDEX" \
     --reinstall-package torch
 else
-  [ -n "$TORCH_CUDA" ] && echo "TORCH_CUDA is ignored on $(uname -s): no CUDA wheels; using the default torch build."
+  [ -n "$TORCH_CUDA" ] && [ "$TORCH_CUDA" != cpu ] && echo "TORCH_CUDA is ignored on $(uname -s): no CUDA wheels; using the default torch build."
   uv pip install --python "$PY" torch==2.2.2
 fi
 

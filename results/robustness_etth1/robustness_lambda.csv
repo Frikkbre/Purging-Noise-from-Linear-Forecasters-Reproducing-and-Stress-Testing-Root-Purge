@@ -1,0 +1,3 @@
+sigma,λ chosen on val,test MSE at that λ,best test λ,best test MSE,λ=0 MSE
+0.0,2.0,0.351404,2.0,0.351404,0.374492
+0.5,2.0,0.356778,1.0,0.356754,0.369868
