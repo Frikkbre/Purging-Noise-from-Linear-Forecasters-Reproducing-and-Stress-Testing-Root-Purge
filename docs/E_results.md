@@ -1,6 +1,6 @@
 # Grade E: ETTh1 reproduction (plain linear vs RRR vs Root Purge)
 
-*Notebook: `src/Task E: Reproduce on dataset 1.ipynb`. Numbers come from `results/official/` (`summary.csv`, `rootpurge_all_runs.csv`) and the figures are in the same folder. All numbers below are from the GPU run of the authors' code unless marked otherwise.*
+*Notebook: `src/Task E/Task E: Reproduce on dataset 1.ipynb`. Numbers come from `results/official/` (`summary.csv`, `rootpurge_all_runs.csv`) and the figures are in the same folder. All numbers below are from the GPU run of the authors' code unless marked otherwise.*
 
 ## Setup
 

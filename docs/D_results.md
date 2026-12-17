@@ -1,9 +1,9 @@
 # Grade D: Weather reproduction and robustness
 
 *Notebooks:*
-* *`src/ReproduceOnDataset2.ipynb`: RRR.*
-* *`src/ReproduceOnDataset2_RootPurge.ipynb`: Root Purge, 80 runs. Results are in `results/official_weather/`.*
-* *`src/ReproduceOnDataset2_Robustness.ipynb`: robustness tests, 270 runs. Results are in `results/robustness_weather/`.*
+* *`../src/Task D/ReproduceOnDataset2.ipynb`: RRR.*
+* *`../src/Task D/ReproduceOnDataset2_RootPurge.ipynb`: Root Purge, 80 runs. Results are in `results/official_weather/`.*
+* *`../src/Task D/ReproduceOnDataset2_Robustness.ipynb`: robustness tests, 270 runs. Results are in `results/robustness_weather/`.*
 
 *Everything uses the authors' official code, run unmodified on CPU.*
 
