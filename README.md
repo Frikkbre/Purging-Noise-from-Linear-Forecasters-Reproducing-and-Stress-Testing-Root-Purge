@@ -20,7 +20,7 @@ former repository). Confirm in the paper which benchmarks it reports before week
 
 ### [Dataset 1](https://github.com/zhouhaoyi/ETDataset.git)
 
-#### [Dataset 2](https://github.com/thuml/Autoformer.git)
+### [Dataset 2](https://github.com/thuml/Autoformer.git)
 
 ### How to run
 
