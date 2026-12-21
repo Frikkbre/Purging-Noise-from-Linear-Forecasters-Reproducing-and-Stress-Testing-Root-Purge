@@ -1,0 +1,20 @@
+train 7825
+[robustness] train rows 8640 -> 864, train windows 49, lr mode official
+test 2785
+val 2785
+SpecLinear_data_ETTh1_official_0.5_2021_d0.00_IN_dm64_df2048_L720_F96_regC0.5000
+using cpu as training device!
+================start_train================
+Step: 50, lr: 3.92758e-06 | Train loss:0.5662 mse:0.5199 checker:0.0123 | Vali loss: 1.330/0.839 | Test loss: 0.697/0.575
+Validation loss decreased (inf --> 1.330434).  Saving model ...
+Step: 100, lr: 2.02419e-08 | Train loss:0.5625 mse:0.5180 checker:0.0119 | Vali loss: 1.328/0.839 | Test loss: 0.696/0.575
+Validation loss decreased (1.330434 --> 1.328204).  Saving model ...
+Step: 150, lr: 1.04322e-10 | Train loss:0.5631 mse:0.5180 checker:0.0120 | Vali loss: 1.329/0.839 | Test loss: 0.696/0.575
+EarlyStopping counter: 1 out of 300
+Step: 200, lr: 5.37653e-13 | Train loss:0.5629 mse:0.5180 checker:0.0120 | Vali loss: 1.330/0.839 | Test loss: 0.696/0.575
+EarlyStopping counter: 2 out of 300
+Step: 250, lr: 2.77094e-15 | Train loss:0.5621 mse:0.5180 checker:0.0118 | Vali loss: 1.332/0.840 | Test loss: 0.696/0.575
+EarlyStopping counter: 3 out of 300
+Step: 300, lr: 1.42808e-17 | Train loss:0.5632 mse:0.5180 checker:0.0121 | Vali loss: 1.329/0.839 | Test loss: 0.696/0.575
+EarlyStopping counter: 4 out of 300
+================end_train================
