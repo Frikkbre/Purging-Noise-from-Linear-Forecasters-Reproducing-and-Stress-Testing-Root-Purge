@@ -1,0 +1,19 @@
+{
+ "dataset": "ETTh1",
+ "model": "SpecLinear",
+ "H": 96,
+ "L": 720,
+ "frac": 0.1,
+ "lam": 0.5,
+ "seed": 2023,
+ "lr_mode": "step",
+ "pass_steps": 62,
+ "test_mse": 0.61582,
+ "test_mae": 0.5321456581642647,
+ "val_mse": 1.118401,
+ "best_step": 50,
+ "train_steps": 5000,
+ "train_windows": 49,
+ "device": "cpu",
+ "seconds": 89.3
+}

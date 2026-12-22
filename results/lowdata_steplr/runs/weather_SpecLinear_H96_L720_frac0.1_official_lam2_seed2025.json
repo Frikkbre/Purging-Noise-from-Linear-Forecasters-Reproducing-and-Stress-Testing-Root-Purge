@@ -1,0 +1,19 @@
+{
+ "dataset": "weather",
+ "model": "SpecLinear",
+ "H": 96,
+ "L": 720,
+ "frac": 0.1,
+ "lam": 2.0,
+ "seed": 2025,
+ "lr_mode": "official",
+ "pass_steps": 282,
+ "test_mse": 0.16545,
+ "test_mae": 0.22844100039782786,
+ "val_mse": 0.411393,
+ "best_step": 4250,
+ "train_steps": 5000,
+ "train_windows": 2874,
+ "device": "cpu",
+ "seconds": 1437.4
+}
